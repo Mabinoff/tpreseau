@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MémoAtelier — DodoSzenberg Industries</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>MémoAtelier</h1>
+      <p class="muted">
+        DodoSzenberg Industries — carnet interne (front dédié · API cloud)
+      </p>
+
+      <section>
+        <h2>API</h2>
+        <p>Base : <code id="api-base">…</code></p>
+        <button type="button" id="btn-health">Tester /api/health</button>
+        <pre id="health-out">—</pre>
+      </section>
+
+      <section>
+        <h2>Notes (Supabase via API)</h2>
+        <form id="note-form">
+          <label>
+            Nouvelle note
+            <input id="note-input" name="body" maxlength="200" required placeholder="ex. Hello fil rouge" />
+          </label>
+          <button type="submit">Enregistrer</button>
+        </form>
+        <button type="button" id="btn-reload">Recharger la liste</button>
+        <ul id="notes"></ul>
+        <pre id="notes-err" class="err"></pre>
+      </section>
+    </main>
+    <script src="/config.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

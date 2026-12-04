@@ -1,0 +1,11 @@
+{
+  "name": "fil-rouge-api",
+  "private": true,
+  "description": "API serverless Vercel — TP fil rouge (Supabase)",
+  "scripts": {
+    "test": "node --test test/sanity.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
